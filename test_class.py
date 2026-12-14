@@ -27,4 +27,4 @@ car2 = Car("그랜저",20,"blue")
 # print(car2)
 
 car1.accel()
-print(car1.name,car1.speed)
+print(car1.name,car1.speed,car1.color)
